@@ -18,7 +18,7 @@
     "images": "node scripts/make-images.mjs"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
